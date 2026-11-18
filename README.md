@@ -1,15 +1,19 @@
-```console
-shiva@kabalee:~$ whoami
-Shiva Kabalee | Cybersecurity Engineering @ University of Kansas
-shiva@kabalee:~$ cat certs.txt
-CompTIA Security+
-shiva@kabalee:~$ cat motto.txt
-I secure systems. I ship products. Hack. Build. Repeat.
-```
+<a href="https://shivakabalee.me"><img src="./cards/hero.svg" width="100%" alt="Shiva Kabalee. Cybersecurity Engineering at the University of Kansas. CompTIA Security+. Hack. Build. Repeat." /></a>
+
+<img src="./cards/graph.svg" width="100%" alt="Contribution graph for the last year" />
+
+<img src="./cards/months.svg" width="100%" alt="Contributions per month, with longest streak, active days, busiest day and best month" />
+
+<a href="https://github.com/shivendirank?tab=repositories"><img src="./cards/tile-hack.svg" width="32.5%" alt="Hack: hackathon builds" /></a>
+<a href="https://shivakabalee.me/about"><img src="./cards/tile-secure.svg" width="32.5%" alt="Secure: CompTIA Security+ certified" /></a>
+<a href="https://shivakabalee.me/work"><img src="./cards/tile-ship.svg" width="32.5%" alt="Ship: public repos" /></a>
 
 I build things the way an attacker would look at them: what's trusted, what can be tampered with, and what has to be provable after the fact. Most of these projects were built in a weekend at a hackathon.
 
-🌐 [shivakabalee.me](https://shivakabalee.me)
+<a href="https://github.com/shivendirank/UBC-Hackathon-Austin"><img src="./cards/repo-ubc-hackathon-austin.svg" width="49.5%" alt="Thin Ice: prediction-market risk assessments hashed onto Solana" /></a>
+<a href="https://github.com/shivendirank/BlockathonKU"><img src="./cards/repo-blockathonku.svg" width="49.5%" alt="Flight Chain: crash telemetry anchored to IPFS, XRPL digital twin and escrow" /></a>
+<a href="https://github.com/shivendirank/Atlas-Hackathon"><img src="./cards/repo-atlas-hackathon.svg" width="49.5%" alt="Atlas Medical: records shared only between verified parties" /></a>
+<a href="https://github.com/shivendirank/KUBI-Sigma-Males-Project"><img src="./cards/repo-kubi-sigma-males-project.svg" width="49.5%" alt="KUBI Confessions: anonymous posting with one vote per user" /></a>
 
 ## 🛡️ Focus areas
 
@@ -18,15 +22,7 @@ I build things the way an attacker would look at them: what's trusted, what can 
 - **Web3 security:** escrow flows, on-chain risk signals, adversarial market data
 - **Threat modeling:** thinking through trust boundaries before writing the first line
 
-## 🔐 Featured projects
-
-| Project | Security angle | Stack |
-|---|---|---|
-| [**Thin Ice**](https://github.com/shivendirank/UBC-Hackathon-Austin) | Detects thin or contradictory prediction markets at *executable* prices, has an AI agent investigate incidents, and **hashes each risk assessment onto Solana** so other programs can pause on bad data. UBC 2026 Hackathon. | Python · Solana · MCP · Grok |
-| [**Flight Chain**](https://github.com/shivendirank/BlockathonKU) | Crash telemetry from an Arduino IMU is **anchored to IPFS as tamper-evident evidence**, then an XRPL digital-twin NFT and rescue escrow are updated. | Next.js · XRPL · IPFS · Arduino |
-| [**Atlas Medical Supply Network**](https://github.com/shivendirank/Atlas-Hackathon) | **Medical records shared only between verified parties**, with queue-based verification. MBC Hackathon, Base track. | TypeScript · Redis · Base |
-| [**KUBI Confessions**](https://github.com/shivendirank/KUBI-Sigma-Males-Project) | Real-time anonymous posting with one vote per user and a token economy. Monad Blitz Hackathon. | TypeScript · Firebase · Monad |
-| [**NBA Shooting Data**](https://github.com/shivendirank/NBA-Shooting-Data-) | Data analysis: from which range are players most likely to score? | Python · Data analysis |
+Also: [**NBA Shooting Data**](https://github.com/shivendirank/NBA-Shooting-Data-), from which range are players most likely to score?
 
 ## 🧰 Toolbox
 
@@ -38,3 +34,5 @@ I build things the way an attacker would look at them: what's trusted, what can 
 ## 📫 Reach me
 
 Portfolio: [shivakabalee.me](https://shivakabalee.me). Open to security internships and hackathon teams.
+
+<sub>The cards above are animated SVGs redrawn every morning from my contribution data by a GitHub Action (`scripts/render_cards.py`). The activity ledger in the header is a real sha-256 chain over my last four weeks of contributions.</sub>
