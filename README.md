@@ -1,3 +1,9 @@
+### 👋 Hi, I'm Shiva! Nice to meet you.
+
+I'm a soon-to-be security engineer (a student will have to do for now 😄), juggling university, hackathons and fantasy football season.
+
+Feel free to reach out at [shivakaba2@gmail.com](mailto:shivakaba2@gmail.com). I love hearing about new projects and opportunities, especially anything security related!
+
 ### 🌐 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivendirankabaleeswaran)
