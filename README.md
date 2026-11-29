@@ -1,38 +1,22 @@
-<a href="https://shivakabalee.me"><img src="./cards/hero.svg" width="100%" alt="Shiva Kabalee. Cybersecurity Engineering at the University of Kansas. CompTIA Security+. Hack. Build. Repeat." /></a>
+### 🌐 Socials:
 
-<img src="./cards/graph.svg" width="100%" alt="Contribution graph for the last year" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivendirankabaleeswaran)
+[![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white)](https://medium.com/@shivakaba2)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C8FF00?logo=googlechrome&logoColor=black)](https://shivakabalee.me)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivakaba2@gmail.com)
 
-<img src="./cards/months.svg" width="100%" alt="Contributions per month, with longest streak, active days, busiest day and best month" />
+### 💻 Tech Stack:
 
-<a href="https://github.com/shivendirank?tab=repositories"><img src="./cards/tile-hack.svg" width="32.5%" alt="Hack: hackathon builds" /></a>
-<a href="https://shivakabalee.me/about"><img src="./cards/tile-secure.svg" width="32.5%" alt="Secure: CompTIA Security+ certified" /></a>
-<a href="https://shivakabalee.me/work"><img src="./cards/tile-ship.svg" width="32.5%" alt="Ship: public repos" /></a>
+**Build**
 
-I build things the way an attacker would look at them: what's trusted, what can be tampered with, and what has to be provable after the fact. Most of these projects were built in a weekend at a hackathon.
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,fastapi,nextjs,react,firebase,redis,git" alt="Python, TypeScript, FastAPI, Next.js, React Native, Firebase, Redis, Git" /></a> <img src="./cards/stack-web3-ai.svg" alt="Solana, XRPL, IPFS, Claude API" />
 
-<a href="https://github.com/shivendirank/UBC-Hackathon-Austin"><img src="./cards/repo-ubc-hackathon-austin.svg" width="49.5%" alt="Thin Ice: prediction-market risk assessments hashed onto Solana" /></a>
-<a href="https://github.com/shivendirank/BlockathonKU"><img src="./cards/repo-blockathonku.svg" width="49.5%" alt="Flight Chain: crash telemetry anchored to IPFS, XRPL digital twin and escrow" /></a>
-<a href="https://github.com/shivendirank/Atlas-Hackathon"><img src="./cards/repo-atlas-hackathon.svg" width="49.5%" alt="Atlas Medical: records shared only between verified parties" /></a>
-<a href="https://github.com/shivendirank/KUBI-Sigma-Males-Project"><img src="./cards/repo-kubi-sigma-males-project.svg" width="49.5%" alt="KUBI Confessions: anonymous posting with one vote per user" /></a>
+**Security**
 
-## 🛡️ Focus areas
+<img src="https://skillicons.dev/icons?i=linux,kali,bash" alt="Linux, Kali Linux, Bash" /> <img src="./cards/stack-security.svg" alt="Burp Suite, Wireshark, OWASP, Metasploit, VirusTotal, TryHackMe" />
 
-- **Integrity and verifiable evidence:** hashing and anchoring records on-chain or on IPFS so nobody can quietly rewrite them later
-- **Secure data handling:** privacy-first design, encrypted secrets, keys kept server-side and never shipped to clients
-- **Web3 security:** escrow flows, on-chain risk signals, adversarial market data
-- **Threat modeling:** thinking through trust boundaries before writing the first line
+### 🎧 On Repeat:
 
-Also: [**NBA Shooting Data**](https://github.com/shivendirank/NBA-Shooting-Data-), from which range are players most likely to score?
+<a href="https://music.apple.com/profile/shivakabalee"><img src="./cards/on-repeat.svg" width="100%" alt="Listening on Apple Music: Around Me by Metro Boomin and Don Toliver" /></a>
 
-## 🧰 Toolbox
-
-**Security:** `Threat modeling` `Cryptographic hashing` `Secrets management` `OAuth` `Security+ (network, identity, risk)`
-**Code:** `Python` `TypeScript` `FastAPI` `Next.js` `React Native`
-**Chains:** `Solana` `XRPL` `Base` `Monad` `IPFS`
-**AI:** `Claude API` `MCP` `YOLO`
-
-## 📫 Reach me
-
-Portfolio: [shivakabalee.me](https://shivakabalee.me). Open to security internships and hackathon teams.
-
-<sub>The cards above are animated SVGs redrawn every morning from my contribution data by a GitHub Action (`scripts/render_cards.py`). The activity ledger in the header is a real sha-256 chain over my last four weeks of contributions.</sub>
+[![Apple Music](https://img.shields.io/badge/Listen_on_Apple_Music-FA243C?style=for-the-badge&logo=applemusic&logoColor=white)](https://music.apple.com/profile/shivakabalee)

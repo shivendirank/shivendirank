@@ -5,7 +5,7 @@ NAME_FIRST = "Shiva"
 NAME_LAST = "Kabalee."
 PROMPT = "shiva@kabalee:~$ whoami"
 ROLE = "Cybersecurity Engineering · University of Kansas"
-CERT = "CompTIA Security+"
+CERT = "AppSec · Cloud · AI"
 MOTTO = ["Hack.", "Build.", "Repeat."]
 STATUS = "Open to security internships and hackathon teams"
 SITE = "https://shivakabalee.me"
@@ -31,8 +31,8 @@ TILES = [
     {
         "key": "secure",
         "label": "02 / SECURE",
-        "value": "Sec+",
-        "caption": "CompTIA certified",
+        "value": "AppSec",
+        "caption": "security focus",
         "sub": "network · identity · risk",
         "href": SITE + "/about",
         "inverse": True,
