@@ -17,6 +17,6 @@
 
 ### 🎧 On Repeat:
 
-<a href="https://music.apple.com/profile/shivakabalee"><img src="./cards/on-repeat.svg" width="100%" alt="Listening on Apple Music: Around Me by Metro Boomin and Don Toliver" /></a>
+<a href="https://music.apple.com/profile/shivakabalee"><img src="./cards/on-repeat.svg" width="100%" alt="Listening on Apple Music: Hurt You by The Weeknd and Gesaffelstein" /></a>
 
 [![Apple Music](https://img.shields.io/badge/Listen_on_Apple_Music-FA243C?style=for-the-badge&logo=applemusic&logoColor=white)](https://music.apple.com/profile/shivakabalee)
